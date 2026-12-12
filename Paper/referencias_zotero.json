@@ -1,0 +1,1595 @@
+[
+  {
+    "id": 930,
+    "type": "article-journal",
+    "container-title": "Revista Moneda",
+    "issue": "197",
+    "page": "57-63",
+    "publisher": "Banco Central de Reserva del Perú",
+    "title": "Análisis de la integración regional de bolsas de valores: un enfoque de organización industrial",
+    "author": [
+      {
+        "family": "Ruiz",
+        "given": "Delia"
+      },
+      {
+        "family": "Alvarado",
+        "given": "Claudia"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2024"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 932,
+    "type": "article-journal",
+    "abstract": "This study aims to characterize the main research topicsthat have been addressed regarding the Latin AmericanIntegrated Market (MILA) and, based on this, propose future study directions. To this end, 85 articles related to this field, published between 2008 and 2022 in journals indexed in Scopus, WOS and Google Scholar, were reviewed. The results suggest that research on MILA focused on several attributes of financial markets and corporate reporting following the integration agreement, which, along with exploratory studies on the transactional  efficiency of the platform, will continue to be strengthened after the potential incorporation of new members to this market and the merger of the stock exchanges of Chile, Colombia and Peru to create the Nuam Exchange.",
+    "container-title": "Revista Finanzas y Política Económica",
+    "DOI": "10.14718/revfinanzpolitecon.v16.n2.2024.1",
+    "ISSN": "2011-7663",
+    "issue": "2",
+    "language": "es",
+    "license": "Derechos de autor 2024 Juan Camilo Cardona Montoya",
+    "page": "317-354",
+    "source": "revfinypolecon.ucatolica.edu.co",
+    "title": "La integración del mercado bursátil latinoamericano: Una revisión sistemática de la literatura",
+    "title-short": "La integración del mercado bursátil latinoamericano",
+    "volume": "16",
+    "author": [
+      {
+        "family": "Montoya",
+        "given": "Juan Camilo Cardona"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2024",
+          7,
+          24
+        ]
+      ]
+    }
+  },
+  {
+    "id": 934,
+    "type": "article-journal",
+    "abstract": "El propósito de este trabajo es analizar el efecto los avances del proyecto de integración de las bolsas de valores de Colombia, Chile y Perú, conocido como NUAM, ha tenido en la profundidad del mercado bursátil de cada país, identificando cambios potenciales en liquidez y eficiencia del mercado. NUAM es un proyecto iniciado en 2020 que busca la creación de un mercado único a partir de la integración de las bolsas de los tres países mediante la unificación de su infraestructura, así como la estandarización de sus condiciones y reglas de operación. A partir de la aplicación de pruebas de Wright, se identificaron los posibles cambios en el flujo de información en los mercados de los tres países participantes asociados a hitos importantes en el proceso de integración que se ha venido dando en los últimos cinco años. Los resultados dan evidencia a favor de la eficiencia informativa en los tres mercados, siendo Chile el que muestra un mejor resultado seguido de Colombia y Perú. La oficialización de la creación del Holding dentro del proceso de integración aparece como el hito más relevante con una relación positiva en términos de la eficiencia informativa de los mercados involucrados en el proceso. Finalmente, de la revisión de experiencias de integración previas, se identifican riesgos relacionados con la distribución asimétrica de la eficiencia informativa y la concentración de ganancias de liquidez principalmente para las grandes empresas en los tres países, los cuales se han observado en otros procesos de integración en el mundo que deben ser considerados. (Texto tomado de la fuente).",
+    "language": "spa",
+    "publisher": "Universidad Nacional de Colombia",
+    "source": "repositorio.unal.edu.co",
+    "title": "Integración de bolsas para América Latina: Perspectivas, oportunidades y retos para Colombia",
+    "title-short": "Integración de bolsas para América Latina",
+    "URL": "https://repositorio.unal.edu.co/handle/unal/89336",
+    "author": [
+      {
+        "family": "Ortiz Mayorga",
+        "given": "Bryan"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          6,
+          5
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          11,
+          10
+        ]
+      ]
+    }
+  },
+  {
+    "id": 915,
+    "type": "article-journal",
+    "container-title": "The Journal of Finance",
+    "DOI": "10.1111/j.1540-6261.1952.tb01525.x",
+    "ISSN": "1540-6261",
+    "issue": "1",
+    "language": "en",
+    "license": "© 1952 the American Finance Association",
+    "note": "_eprint: https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1540-6261.1952.tb01525.x",
+    "page": "77-91",
+    "source": "Wiley Online Library",
+    "title": "Portfolio selection",
+    "volume": "7",
+    "author": [
+      {
+        "family": "Markowitz",
+        "given": "Harry"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "1952"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 731,
+    "type": "article-journal",
+    "archive": "ScienceDirect",
+    "archive_location": "S0377221713008898",
+    "container-title": "European Journal of Operational Research",
+    "DOI": "10.1016/j.ejor.2013.10.060",
+    "ISSN": "0377-2217",
+    "issue": "2",
+    "journalAbbreviation": "European Journal of Operational Research",
+    "page": "356-371",
+    "title": "60 Years of portfolio optimization: Practical challenges and current trends",
+    "volume": "234",
+    "author": [
+      {
+        "family": "Kolm",
+        "given": "Petter N."
+      },
+      {
+        "family": "Tütüncü",
+        "given": "Reha"
+      },
+      {
+        "family": "Fabozzi",
+        "given": "Frank J."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2014",
+          4,
+          16
+        ]
+      ]
+    }
+  },
+  {
+    "id": 733,
+    "type": "article-journal",
+    "abstract": "When we make investments, one of the most relevant problems for investors is how to optimize their portfolio, finding the best possible combination of selected assets in terms of the return-risk ratio. The best-known method, which served as the basis for other models, is Markowitz's Mean Variance. However, some authors have pointed out that it presents stability and concentration issues in practical cases. In this study, it is implemented a practical case of the Hierarchical Risk Parity model by López de Prado. This relatively recent optimization model leverages the benefits of computer science to implement it in an international multi-asset portfolio and examine how this new model adjusts when applied to the stock market.",
+    "language": "spa",
+    "publisher": "Universidad EAFIT",
+    "source": "repository.eafit.edu.co",
+    "title": "Modelo de paridad de riesgo jerárquico: Optimización de portafolio multiactivo",
+    "title-short": "Modelo de paridad de riesgo jerárquico",
+    "URL": "https://hdl.handle.net/10784/32842",
+    "author": [
+      {
+        "family": "Mena Valencia",
+        "given": "Neyler Amado"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2025",
+          8,
+          11
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2023"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 737,
+    "type": "article-journal",
+    "archive": "Springer Nature Journals",
+    "archive_location": "edssjs.22870A67",
+    "container-title": "Journal of Asset Management",
+    "DOI": "10.1057/s41260-023-00347-8",
+    "ISSN": "1470-8272",
+    "issue": "2",
+    "journalAbbreviation": "Journal of Asset Management",
+    "page": "136-146",
+    "title": "Network risk parity: Graph theory-based portfolio construction.",
+    "volume": "25",
+    "author": [
+      {
+        "family": "Ciciretti",
+        "given": "Vito"
+      },
+      {
+        "family": "Pallotta",
+        "given": "Alberto"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2024",
+          3,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": 735,
+    "type": "article-journal",
+    "abstract": "The construction and optimization of a portfolio is a complex process that has been a historically active research area in finance. For portfolios with highly correlated assets, the performance of traditional risk-based asset allocations methods such as the mean-variance (MV) model is limited when numerous assets are correlated. A novel clustering-based asset allocation method, called Hierarchical Risk Parity (HRP), provides an opportunity to mitigate these limitations in portfolio construction. HRP utilizes the hierarchical relationships between the covariance of assets in a portfolio to determine weight distributions, eliminating the need for the inversion of the covariance matrix that is required by most traditional risk-based asset allocation methods. This research examines the viability of Hierarchical Risk Parity (HRP) method in portfolio construction of a US equity portfolio and compares the performances of HRP to traditional asset allocation methods exemplified by the mean-variance (MV) method. The results of this research show that the performance of the HRP method is comparable to the performance of the MV method. Given these findings, HRP provides an advantageous approach for portfolio construction in practical scenarios where correlated assets are present in the portfolios.",
+    "container-title": "Journal of Economic Analysis",
+    "issue": "3",
+    "language": "en",
+    "page": "106-125",
+    "publisher": "Anser Press",
+    "source": "ideas.repec.org",
+    "title": "A study of hierarchical risk parity in portfolio construction",
+    "volume": "3",
+    "author": [
+      {
+        "family": "Palit",
+        "given": "Debjani"
+      },
+      {
+        "family": "Prybutok",
+        "given": "Victor R."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2024"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 922,
+    "type": "article",
+    "abstract": "This paper introduces the Hierarchical Risk Parity (HRP) approach. HRP portfolios address three major concerns of quadratic optimizers in general and Markowitz’s CLA in particular: Instability, concentration and underperformance.HRP applies modern mathematics (graph theory and machine learning techniques) to build a diversified portfolio based on the information contained in the covariance matrix. However, unlike quadratic optimizers, HRP does not require the invertibility of the covariance matrix. In fact, HRP can compute a portfolio on an ill-degenerated or even a singular covariance matrix, an impossible feat for quadratic optimizers. Monte Carlo experiments show that HRP delivers lower out-of-sample variance than CLA, even though minimum-variance is CLA’s optimization objective. HRP also produces less risky portfolios out-of-sample compared to traditional risk parity methods.A presentation can be found at http://ssrn.com/abstract=2713516.",
+    "DOI": "10.2139/ssrn.2708678",
+    "genre": "SSRN Scholarly Paper",
+    "language": "en",
+    "number": "2708678",
+    "publisher": "Social Science Research Network",
+    "publisher-place": "Rochester, NY",
+    "source": "papers.ssrn.com",
+    "title": "Building diversified portfolios that outperform out-of-sample",
+    "URL": "https://papers.ssrn.com/abstract=2708678",
+    "author": [
+      {
+        "family": "Lopez de Prado",
+        "given": "Marcos"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          6,
+          4
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2016",
+          5,
+          23
+        ]
+      ]
+    }
+  },
+  {
+    "id": 717,
+    "type": "article-journal",
+    "archive": "arXiv",
+    "archive_location": "edsarx.2210.00984",
+    "DOI": "10.1007/978-981-19-3391-2_34",
+    "title": "A comparative study of hierarchical risk parity portfolio and eigen portfolio on the NIFTY 50 stocks",
+    "URL": "http://arxiv.org/abs/2210.00984",
+    "author": [
+      {
+        "family": "Sen",
+        "given": "Jaydip"
+      },
+      {
+        "family": "Dutta",
+        "given": "Abhishek"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2025",
+          8,
+          11
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2022",
+          10,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": 927,
+    "type": "article-journal",
+    "abstract": "The Hierarchical Equal Risk Contribution (HERC) approach, as proposed by Raffinot (2017, 2018), is introduced here. Similar to the model proposed by López de Prado (2016), it incorporates machine learning techniques for port­folio optimization, addressing certain limitations of the Mean-Variance model by Markowitz (1952). An application of the HERC model is conducted, consid­ering Single and Ward linkage methods for hierarchical clustering of a set of assets traded on the NYSE, with companies located in Latin American countries. The results indicate that, for this set of assets, the Ward clustering and hierarchy method is characterized by being intra-country, resulting in a more compact number of clusters compared to the Single clustering method. Additionally, it demonstrates better performance, lower volatility, and a higher Sharpe ratio.",
+    "container-title": "ODEON",
+    "DOI": "10.18601/17941113.n25.03",
+    "ISSN": "2346-2140",
+    "issue": "25",
+    "language": "es",
+    "license": "Derechos de autor 2024 Daniel  Aragón Urrego",
+    "page": "55-71",
+    "source": "revistas.uexternado.edu.co",
+    "title": "Aplicación del modelo contribución jerárquica de igual riesgo con ADR latinoamericanos",
+    "author": [
+      {
+        "family": "Urrego",
+        "given": "Daniel Aragón"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2024",
+          3,
+          21
+        ]
+      ]
+    }
+  },
+  {
+    "id": 936,
+    "type": "article-journal",
+    "abstract": "This research presents a novel hybrid portfolio optimization framework that combines the Hierarchical Risk Parity (HRP) algorithm with two Multi-Criteria Decision-Making (MCDM) methods, MEREC and WEDBA, specifically to overcome fundamental shortcomings in the standard HRP model. The central goal is to alleviate the chaining problem and resolve HRP’s difficulty in identifying the optimal number of clusters, issues known to negatively affect portfolio diversification and risk allocation. To achieve this structural improvement, the Elbow method is integrated directly into the HRP process, ensuring a robust cluster structure is defined before any weight allocation occurs. The MEREC method is then utilized to calculate objective criterion weights, while the WEDBA approach is employed to assess the financial performance of individual assets within each cluster generated by HRP. This HRP–MCDM algorithm is tested using daily closing price data for stocks on the BIST 100 Index covering the 2018–2022 period. The performance of portfolios generated across seven distinct linkage methods (Ward, single, complete, average, weighted, centroid, and median) is rigorously benchmarked against the outcomes from the traditional HRP approach. Findings demonstrate that the HRP–MCDM framework significantly boosts both return levels and risk-adjusted metrics, especially when using the single and Ward linkage method, thereby surpassing the standard HRP algorithm in the majority of test cases. By strategically blending machine-learning-based risk clustering with objective, multi-criteria evaluation, this study makes a vital methodological contribution to the portfolio optimization domain, equipping investors with a more stable, transparent, and performance-focused asset allocation instrument.",
+    "container-title": "Informatica",
+    "DOI": "10.15388/26-INFOR618",
+    "ISSN": "0868-4952, 1822-8844",
+    "language": "en",
+    "page": "1-39",
+    "publisher": "Vilnius University Institute of Data Science and Digital Technologies",
+    "source": "informatica.vu.lt",
+    "title": "A novel hybrid portfolio optimization framework: Integrating HRP with MEREC and WEDBA methods",
+    "title-short": "A Novel Hybrid Portfolio Optimization Framework",
+    "author": [
+      {
+        "family": "Katranci",
+        "given": "Ali"
+      },
+      {
+        "family": "Kundakci",
+        "given": "Nilsen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2026",
+          2,
+          11
+        ]
+      ]
+    }
+  },
+  {
+    "id": 940,
+    "type": "paper-conference",
+    "abstract": "This paper studies the various types of Portfolio optimization techniques. It explains the models and how they differ from each other. The main focus is creating an optimum portfolio of mutual funds with the help of the Mean-Variance, Markowitz Model, Risk Parity and Hierarchical Risk Parity. The portfolios of Mutual funds created by each technique are compared based on expected return, volatility and Sharpe ratio. We also applied a new method, which is a combination of Hierarchical Risk Parity and Mean-Variance, two top performers in the area. The proposed method achieved the best return and an overall robust portfolio.",
+    "container-title": "2023 International Conference on Decision Aid Sciences and Applications (DASA)",
+    "DOI": "10.1109/DASA59624.2023.10286645",
+    "event-title": "2023 International Conference on Decision Aid Sciences and Applications (DASA)",
+    "page": "247-251",
+    "source": "IEEE Xplore",
+    "title": "Portfolio optimization for Indian mutual funds: A comparative study",
+    "title-short": "Portfolio Optimization for Indian Mutual Funds",
+    "URL": "https://ieeexplore.ieee.org/abstract/document/10286645",
+    "author": [
+      {
+        "family": "Bajpai",
+        "given": "Saumya"
+      },
+      {
+        "family": "Sharma",
+        "given": "Abhishek"
+      },
+      {
+        "family": "Deo",
+        "given": "Arpit"
+      },
+      {
+        "family": "Baniya",
+        "given": "Maya"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          6,
+          5
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2023",
+          9
+        ]
+      ]
+    }
+  },
+  {
+    "id": 942,
+    "type": "article-journal",
+    "abstract": "In this paper, we present an efficient implementation of the Hierarchical Risk Parity (HRP) portfolio optimization algorithm. HRP was designed to allocate portfolio weights by building a hierarchical tree of asset clusters and reducing risk through inverse variance allocation across the clusters. Our implementation improves the performance of the original algorithm by reducing its time complexity and making it more suitable for real-time systems. We evaluate the performance of our implementation on various constituents of the S&P 500 index, a market-capitalization-weighted index of 500 leading publicly traded companies in the U.S., using historical price data from 2005 to 2023. We compare the out-of-sample risk-adjusted returns of the HRP algorithm to those of a simple 1/N allocation method and find that the 1/N method outperforms HRP across all experimental setups. However, the HRP generated portfolios had a lower standard deviation by approximately 1% across all experimental setups. These results show that HRP can be of great use in generating portfolios when risk is the primary concern.",
+    "container-title": "Future Generation Computer Systems",
+    "DOI": "10.1016/j.future.2025.107744",
+    "ISSN": "0167-739X",
+    "journalAbbreviation": "Future Generation Computer Systems",
+    "page": "107744",
+    "source": "ScienceDirect",
+    "title": "Hierarchical risk parity: Efficient implementation and real world analysis",
+    "title-short": "Hierarchical risk parity",
+    "volume": "167",
+    "author": [
+      {
+        "family": "Deković",
+        "given": "Dario"
+      },
+      {
+        "family": "Šimović",
+        "given": "Petra Posedel"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          6,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": 965,
+    "type": "article",
+    "abstract": "The aim of this paper is to extend Variational AutoEncoders (VAE) to allow for heavy tailed distribution of the latent space and apply them to the problem of market risk of large portfolios.We extend VAE to incorporate a Student-t distribution as the latent distribution and test their performance on synthetic data. We show that allowing for a latent distribution other than normal improves the VAE performance. Furthermore, we apply this version of VAE for measuring VaR of a large investment portfolio, by compressing the returns to just a few latent factors and simulating their dynamics with a GARCH model. The performance of such a method is better than that involving PCA.Finally, we apply our VAE to the problem of reconstructing implied volatility curves and show its excellent performance also in that application.",
+    "DOI": "10.2139/ssrn.4264976",
+    "genre": "SSRN Scholarly Paper",
+    "language": "en",
+    "number": "4264976",
+    "publisher": "Social Science Research Network",
+    "publisher-place": "Rochester, NY",
+    "source": "papers.ssrn.com",
+    "title": "ariational AutoEncoders with Student-t distribution for large portfolios",
+    "URL": "https://papers.ssrn.com/abstract=4264976",
+    "author": [
+      {
+        "family": "Borovkova",
+        "given": "Svetlana"
+      },
+      {
+        "family": "Oever",
+        "given": "Maurits",
+        "non-dropping-particle": "van den"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          6,
+          11
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2022",
+          11,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": 967,
+    "type": "article-journal",
+    "abstract": "As an asset pricing model in economics and finance, factor model has been widely used in quantitative investment. Towards building more effective factor models, recent years have witnessed the paradigm shift from linear models to more flexible nonlinear data-driven machine learning models. However, due to low signal-to-noise ratio of the financial data, it is quite challenging to learn effective factor models. In this paper, we propose a novel factor model, FactorVAE, as a probabilistic model with inherent randomness for noise modeling. Essentially, our model integrates the dynamic factor model (DFM) with the variational autoencoder (VAE) in machine learning, and we propose a prior-posterior learning method based on VAE, which can effectively guide the learning of model by approximating an optimal posterior factor model with future information. Particularly, considering that risk modeling is important for the noisy stock data, FactorVAE can estimate the variances from the distribution over the latent space of VAE, in addition to predicting returns. The experiments on the real stock market data demonstrate the effectiveness of FactorVAE, which outperforms various baseline methods.",
+    "container-title": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "DOI": "10.1609/aaai.v36i4.20369",
+    "ISSN": "2374-3468",
+    "issue": "4",
+    "language": "en",
+    "license": "Copyright (c) 2022 Association for the Advancement of Artificial Intelligence",
+    "page": "4468-4476",
+    "source": "ojs.aaai.org",
+    "title": "FactorVAE: A probabilistic dynamic factor model based on variational autoencoder for predicting cross-sectional stock returns",
+    "title-short": "FactorVAE",
+    "volume": "36",
+    "author": [
+      {
+        "family": "Duan",
+        "given": "Yitong"
+      },
+      {
+        "family": "Wang",
+        "given": "Lei"
+      },
+      {
+        "family": "Zhang",
+        "given": "Qizhong"
+      },
+      {
+        "family": "Li",
+        "given": "Jian"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2022",
+          6,
+          28
+        ]
+      ]
+    }
+  },
+  {
+    "id": 738,
+    "type": "article-journal",
+    "abstract": "This paper demonstrates that portfolio optimization techniques represented by Markowitz mean-variance and Hierarchical Risk Parity (HRP) optimizers increase the risk-adjusted return of portfolios built with stocks preselected with a machine learning tool. We apply the random forest method to predict the cross-section of expected excess returns and choose n stocks with the highest monthly predictions. We compare three different techniques—mean-variance, HRP, and 1/N— for portfolio weight creation using returns of stocks from the S&P500 and STOXX600 for robustness. The out-of-sample results show that both mean-variance and HRP optimizers outperform the 1/N rule. This conclusion is in the opposition to a common criticism of optimizers’ efficiency and presents a new light on their potential practical usage.",
+    "container-title": "Economic Research-Ekonomska Istraživanja",
+    "DOI": "10.1080/1331677X.2021.1875865",
+    "ISSN": "1331-677X",
+    "issue": "1",
+    "note": "_eprint: https://doi.org/10.1080/1331677X.2021.1875865",
+    "page": "19-37",
+    "publisher": "Routledge",
+    "source": "Taylor and Francis+NEJM",
+    "title": "Building portfolios based on machine learning predictions",
+    "volume": "35",
+    "author": [
+      {
+        "family": "Kaczmarek",
+        "given": "Tomasz"
+      },
+      {
+        "family": "Perez",
+        "given": "Katarzyna"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2022",
+          12,
+          31
+        ]
+      ]
+    }
+  },
+  {
+    "id": 744,
+    "type": "article-journal",
+    "abstract": "Disease risk prediction poses a significant and growing challenge in the medical field. While researchers have increasingly utilised machine learning (ML) algorithms to tackle this issue, supervised ML methods remain dominant. However, there is a rising interest in unsupervised techniques, especially in situations where data labels might be missing — as seen with undiagnosed or rare diseases. This study delves into comparing unsupervised ML models for disease prediction.",
+    "container-title": "Health and Technology",
+    "DOI": "10.1007/s12553-023-00805-8",
+    "ISSN": "2190-7196",
+    "issue": "1",
+    "journalAbbreviation": "Health Technol.",
+    "language": "en",
+    "page": "141-154",
+    "source": "Springer Link",
+    "title": "Unsupervised machine learning for disease prediction: A comparative performance analysis using multiple datasets",
+    "title-short": "Unsupervised machine learning for disease prediction",
+    "volume": "14",
+    "author": [
+      {
+        "family": "Lu",
+        "given": "Haohui"
+      },
+      {
+        "family": "Uddin",
+        "given": "Shahadat"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2024",
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": 772,
+    "type": "book",
+    "abstract": "Learn to understand and implement the latest machine learning innovations to improve your investment performanceMachine learning (ML) is changing virtually every aspect of our lives. Today, ML algorithms accomplish tasks that – until recently – only expert humans could perform. And finance is ripe for disruptive innovations that will transform how the following generations understand money and invest.In the book, readers will learn how to:Structure big data in a way that is amenable to ML algorithmsConduct research with ML algorithms on big dataUse supercomputing methods and back test their discoveries while avoiding false positivesAdvances in Financial Machine Learning addresses real life problems faced by practitioners every day, and explains scientifically sound solutions using math, supported by code and examples. Readers become active users who can test the proposed solutions in their individual setting.Written by a recognized expert and portfolio manager, this book will equip investment professionals with the groundbreaking tools needed to succeed in modern finance.",
+    "ISBN": "978-1-119-48208-6",
+    "language": "English",
+    "number-of-pages": "400",
+    "publisher": "Wiley",
+    "publisher-place": "Hoboken, New Jersey",
+    "source": "Amazon",
+    "title": "Advances in financial machine learning",
+    "author": [
+      {
+        "family": "Prado",
+        "given": "Marcos Lopez",
+        "dropping-particle": "de"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2018"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 749,
+    "type": "article-journal",
+    "archive": "Springer Nature Journals",
+    "archive_location": "edssjs.F461F57B",
+    "container-title": "Complex Adaptive Systems Modeling",
+    "DOI": "10.1186/s40294-016-0020-0",
+    "ISSN": "2194-3206",
+    "issue": "1",
+    "journalAbbreviation": "Complex Adaptive Systems Modeling",
+    "page": "1-20",
+    "title": "Complex building's energy system operation patterns analysis using bag of words representation with hierarchical clustering",
+    "volume": "4",
+    "author": [
+      {
+        "family": "Habib",
+        "given": "Usman"
+      },
+      {
+        "family": "Hayat",
+        "given": "Khizar"
+      },
+      {
+        "family": "Zucker",
+        "given": "Gerhard"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2016",
+          12,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": 746,
+    "type": "article-journal",
+    "abstract": "The pivot and cluster strategy (PCS) is a diagnostic reasoning strategy that automatically elicits disease clusters similar to a differential diagnosis in a batch. Although physicians know empirically which disease clusters are similar, there has been no quantitative evaluation. This study aimed to determine whether inter-disease distances between word embedding vectors using the PCS are a valid quantitative representation of similar disease groups in a limited domain.",
+    "container-title": "BMC Medical Informatics and Decision Making",
+    "DOI": "10.1186/s12911-022-02061-8",
+    "ISSN": "1472-6947",
+    "issue": "1",
+    "journalAbbreviation": "BMC Medical Informatics and Decision Making",
+    "page": "322",
+    "source": "BioMed Central",
+    "title": "Validating the representation of distance between infarct diseases using word embedding",
+    "volume": "22",
+    "author": [
+      {
+        "family": "Yokokawa",
+        "given": "Daiki"
+      },
+      {
+        "family": "Noda",
+        "given": "Kazutaka"
+      },
+      {
+        "family": "Yanagita",
+        "given": "Yasutaka"
+      },
+      {
+        "family": "Uehara",
+        "given": "Takanori"
+      },
+      {
+        "family": "Ohira",
+        "given": "Yoshiyuki"
+      },
+      {
+        "family": "Shikino",
+        "given": "Kiyoshi"
+      },
+      {
+        "family": "Tsukamoto",
+        "given": "Tomoko"
+      },
+      {
+        "family": "Ikusaka",
+        "given": "Masatomi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2022",
+          12,
+          7
+        ]
+      ]
+    }
+  },
+  {
+    "id": 750,
+    "type": "article-journal",
+    "abstract": "Three-way clustering uses core region and fringe region to describe a cluster, which divide the dataset into three parts. The division helps identify the central core and outer sparse regions of a cluster. One of the main challenges in three-way clustering is the meaningful construction of the two sets. Aimed at handling high-dimensional data and improving the stability of clustering, this paper proposes a novel three-way clustering method. The proposed method uses dimensionality reduction techniques to reduce data dimensions and eliminate noise. Based on the reduced dataset, random sampling and feature extraction are performed multiple times to introduce randomness and diversity, enhancing the algorithm’s robustness. Ensemble strategies are applied on these subsets, and the k-means algorithm is utilized to obtain multiple clustering results. Based on these results, we obtain co-association frequency between different samples and fused clustering result using the single-linkage method of hierarchical clustering. In order to describe the core region and fringe region of each cluster, the similar class of each sample is defined by co-association frequency. The lower and upper approximations of each cluster are obtained based on similar class. The samples in the lower approximation of each cluster belong to the core region of the cluster. The differences between lower and upper approximations of each cluster are defined as fringe region. Therefore, a three-way explanation of each cluster is naturally formed. By employing various UC Irvine Machine Learning Repository (UCI) datasets and comparing different clustering metrics such as Normalized Mutual Information (NMI), Adjusted Rand Index (ARI), and Accuracy (ACC), the experimental results show that the proposed strategy is effective in improving the structure of clustering results.",
+    "container-title": "Mathematics",
+    "DOI": "10.3390/math12131951",
+    "ISSN": "2227-7390",
+    "issue": "13",
+    "language": "en",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "page": "1951",
+    "publisher": "Multidisciplinary Digital Publishing Institute",
+    "source": "www.mdpi.com",
+    "title": "Similarity-based three-way clustering by using dimensionality reduction",
+    "volume": "12",
+    "author": [
+      {
+        "family": "Li",
+        "given": "Anlong"
+      },
+      {
+        "family": "Meng",
+        "given": "Yiping"
+      },
+      {
+        "family": "Wang",
+        "given": "Pingxin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2024",
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": 718,
+    "type": "article-journal",
+    "archive": "Springer Nature Journals",
+    "archive_location": "edssjs.95E80D79",
+    "container-title": "Computational Economics",
+    "DOI": "10.1007/s10614-025-10848-w",
+    "ISSN": "0927-7099",
+    "journalAbbreviation": "Computational Economics",
+    "page": "1-18",
+    "title": "An empirical evaluation of distance metrics in hierarchical risk parity methods for asset allocation",
+    "author": [
+      {
+        "family": "Salas-Molina",
+        "given": "Francisco"
+      },
+      {
+        "family": "Pla-Santamaria",
+        "given": "David"
+      },
+      {
+        "family": "Garcia-Bernabeu",
+        "given": "Ana"
+      },
+      {
+        "family": "Hilario-Caballero",
+        "given": "Adolfo"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          2,
+          14
+        ]
+      ]
+    }
+  },
+  {
+    "id": 944,
+    "type": "article",
+    "abstract": "We introduce a novel approach to portfolio optimization that leverages hierarchical graph structures and the Schur complement method to systematically reduce computational complexity while preserving full covariance information. Inspired by Lopez de Prados hierarchical risk parity and Cottons Schur complement methods, our framework models the covariance matrix as an adjacency-like structure of a hierarchical graph. We demonstrate that portfolio optimization can be recursively reduced across hierarchical levels, allowing optimal weights to be computed efficiently by inverting only small submatrices regardless of portfolio size. Moreover, we translate our results into a recursive algorithm that constructs optimal portfolio allocations. Our results reveal a transparent and mathematically rigorous connection between classical Markowitz mean-variance optimization, hierarchical clustering, and the Schur complement method.",
+    "DOI": "10.48550/arXiv.2503.12328",
+    "note": "arXiv:2503.12328 [q-fin.PM]",
+    "number": "arXiv:2503.12328",
+    "publisher": "arXiv",
+    "source": "arXiv.org",
+    "title": "Hierarchical minimum variance portfolios: A theoretical and algorithmic approach",
+    "title-short": "Hierarchical Minimum Variance Portfolios",
+    "URL": "http://arxiv.org/abs/2503.12328",
+    "author": [
+      {
+        "family": "Mograby",
+        "given": "Gamal"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          6,
+          9
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          3,
+          16
+        ]
+      ]
+    }
+  },
+  {
+    "id": 947,
+    "type": "article",
+    "abstract": "Despite many attempts to make optimization-based portfolio construction in the spirit of Markowitz robust and approachable, it is far from universally adopted. Meanwhile, the collection of more heuristic divide-and-conquer approaches was revitalized by Lopez de Prado where Hierarchical Risk Parity (HRP) was introduced. This paper reveals the hidden connection between these seemingly disparate approaches.",
+    "DOI": "10.48550/arXiv.2411.05807",
+    "note": "arXiv:2411.05807 [q-fin.PM]",
+    "number": "arXiv:2411.05807",
+    "publisher": "arXiv",
+    "source": "arXiv.org",
+    "title": "Schur complementary allocation: A unification of hierarchical risk parity and minimum variance portfolios",
+    "title-short": "Schur Complementary Allocation",
+    "URL": "http://arxiv.org/abs/2411.05807",
+    "author": [
+      {
+        "family": "Cotton",
+        "given": "Peter"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          6,
+          9
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2024",
+          10,
+          29
+        ]
+      ]
+    }
+  },
+  {
+    "id": 950,
+    "type": "article-journal",
+    "abstract": "Risk parity portfolio optimization, using expected shortfall as the risk measure, is investigated when asset returns are fat-tailed and heteroscedastic with regime switching dynamic correlations. The conditional return distribution is modeled by an elliptical multi-variate generalized hyperbolic distribution, allowing for fast parameter estimation via an expectation-maximization algorithm, and a semi-closed form of the risk contributions. A new method for efficient computation of non-Gaussian risk parity weights sidesteps the need for numerical simulations or Cornish–Fisher-type approximations. Accounting for fat-tailed returns, the risk parity allocation is less sensitive to volatility shocks, thereby generating lower portfolio turnover, in particular during market turmoils such as the global financial crisis or the COVID shock. While risk parity portfolios are rather robust to the misuse of the Gaussian distribution, a sophisticated time series model can improve risk-adjusted returns, strongly reduces drawdowns during periods of market stress and enables to use a holistic risk model for portfolio and risk management.",
+    "container-title": "Journal of Time Series Analysis",
+    "DOI": "10.1111/jtsa.12792",
+    "ISSN": "1467-9892",
+    "issue": "2",
+    "language": "en",
+    "note": "_eprint: https://onlinelibrary.wiley.com/doi/pdf/10.1111/jtsa.12792",
+    "page": "353-377",
+    "source": "Wiley Online Library",
+    "title": "Risk parity portfolio optimization under heavy-tailed returns and dynamic correlations",
+    "volume": "46",
+    "author": [
+      {
+        "family": "Paolella",
+        "given": "Marc S."
+      },
+      {
+        "family": "Polak",
+        "given": "Paweł"
+      },
+      {
+        "family": "Walker",
+        "given": "Patrick S."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2025"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 952,
+    "type": "article-journal",
+    "abstract": "none",
+    "DOI": "10.47473/2020rmm0137",
+    "language": "eng",
+    "publisher": "ITA",
+    "source": "unige.iris.cineca.it",
+    "title": "Portfolio optimization and risk management through Hierarchical Risk Parity and Logic Learning Machine: A case study applied to the Turkish stock market",
+    "title-short": "Portfolio optimization and risk management through Hierarchical Risk Parity and Logic Learning Machine",
+    "URL": "https://unige.iris.cineca.it/handle/11567/1174735",
+    "author": [
+      {
+        "family": "Gaggero",
+        "given": "Giacomo"
+      },
+      {
+        "family": "Giribone",
+        "given": "Pier Giuseppe"
+      },
+      {
+        "family": "Muselli",
+        "given": "Marco"
+      },
+      {
+        "family": "Ünal",
+        "given": "Erenay"
+      },
+      {
+        "family": "Verda",
+        "given": "Damiano"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          6,
+          9
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2024"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 955,
+    "type": "article",
+    "abstract": "We propose a two-level, learning-based portfolio method (RL-BHRP) that spreads risk across sectors and stocks, and adjusts exposures as market conditions change. Using U.S. Equities from 2012 to mid-2025, we design the model using 2012 to 2019 data, and evaluate it out-of-sample from 2020 to 2025 against a sector index built from exchange-traded funds and a static risk-balanced portfolio. Over the test window, the adaptive portfolio compounds wealth by approximately 120 percent, compared with 101 percent for the static comparator and 91 percent for the sector benchmark. The average annual growth is roughly 15 percent, compared to 13 percent and 12 percent, respectively. Gains are achieved without significant deviations from the benchmark and with peak-to-trough losses comparable to those of the alternatives, indicating that the method adds value while remaining diversified and investable. Weight charts show gradual shifts rather than abrupt swings, reflecting disciplined rebalancing and the cost-aware design. Overall, the results support risk-balanced, adaptive allocation as a practical approach to achieving stronger and more stable long-term performance.",
+    "DOI": "10.48550/arXiv.2508.11856",
+    "note": "arXiv:2508.11856 [q-fin.PM]",
+    "number": "arXiv:2508.11856",
+    "publisher": "arXiv",
+    "source": "arXiv.org",
+    "title": "Optimal portfolio construction: A reinforcement learning embedded Bayesian hierarchical risk parity (RL-BHRP) approach",
+    "URL": "http://arxiv.org/abs/2508.11856",
+    "author": [
+      {
+        "family": "Kang",
+        "given": "Shaofeng"
+      },
+      {
+        "family": "Tian",
+        "given": "Zeying"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          6,
+          9
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          8,
+          16
+        ]
+      ]
+    }
+  },
+  {
+    "id": 958,
+    "type": "article-journal",
+    "abstract": "We present a framework for modeling asset and portfolio dynamics, incorporating this information into portfolio optimization. We define drivers for asset and portfolio dynamics and their optimal selection. For this framework, we introduce the Commonality Principle, providing a solution for the optimal selection of portfolio drivers as the common drivers. Portfolio constituent dynamics are modeled by Partial Differential Equations, and solutions approximated with neural networks. Sensitivities with respect to the common drivers are obtained via Automatic Adjoint Differentiation. Information on asset dynamics is incorporated via sensitivities into portfolio optimization. Portfolio constituents are embedded into the space of sensitivities with respect to their common drivers, and a distance matrix in this space called the Sensitivity matrix is used to solve the convex optimization for diversification. The sensitivity matrix measures the similarity of the projections of portfolio constituents on a vector space formed by common drivers’ returns and is used to optimize for diversification on both idiosyncratic and systematic risks while adding directionality and future behavior information via returns dynamics. For portfolio optimization, we perform hierarchical clustering on the sensitivity matrix. The clustering tree is used for recursive bisection to obtain the weights. To the best of the author’s knowledge, this is the first time that sensitivities’ dynamics approximated with neural networks have been used for portfolio optimization. Secondly, that hierarchical clustering on a matrix of sensitivities is used to solve the convex optimization problem and incorporate the hierarchical information of these sensitivities. Thirdly, public and listed variables can be used to obtain maximum idiosyncratic and systematic diversification by means of the sensitivity space with respect to optimal portfolio drivers. We reach over-performance in many experiments with respect to all other out-of-sample methods for different markets and real datasets. We also include a recipe for the methodology to increase performance even further, and tackle the main issues in portfolio management such as regimes, non-stationarity, overfitting, and selection bias.",
+    "container-title": "Machine Learning with Applications",
+    "DOI": "10.1016/j.mlwa.2022.100447",
+    "ISSN": "2666-8270",
+    "journalAbbreviation": "Machine Learning with Applications",
+    "page": "100447",
+    "source": "ScienceDirect",
+    "title": "Portfolio optimization based on neural networks sensitivities from assets dynamics respect common drivers",
+    "volume": "11",
+    "author": [
+      {
+        "family": "Rodriguez Dominguez",
+        "given": "Alejandro"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2023",
+          3,
+          15
+        ]
+      ]
+    }
+  },
+  {
+    "id": 961,
+    "type": "article",
+    "abstract": "From a theoretical perspective, portfolio optimization has been well understood for quite some time; Markowitz’ Critical Line Method stems from 1956, for example. In practice, the covariance matrix for portfolio returns is known to be noisy and frequently ill-conditioned, making the necessary inversion of the matrix impractical and inaccurate. The approach of shrinking the covariance matrix in practice solves the inversion issue, but in doing so modifies the relationships between stocks, throwing the baby out with the bathwater. Hierarchical Risk Parity (HRP) took a novel approach to leverage these relationships, and in doing so sidestep the issue of inversion, but limited its scope to sorting the indices. We build upon this philosophy, introducing Recursive Clustering Risk Parity (RCRP). This procedure takes advantage of advances in unsupervised learning and inverse approximations to adhere more completely to these stock relationships by building and leveraging the corresponding tree structure to sidestep inversion, reduce noise impact, and in doing so enhance portfolio performance.",
+    "DOI": "10.2139/ssrn.4580833",
+    "genre": "SSRN Scholarly Paper",
+    "language": "en",
+    "number": "4580833",
+    "publisher": "Social Science Research Network",
+    "publisher-place": "Rochester, NY",
+    "source": "papers.ssrn.com",
+    "title": "Improved portfolio diversification through unsupervised learning",
+    "URL": "https://papers.ssrn.com/abstract=4580833",
+    "author": [
+      {
+        "family": "Lewis",
+        "given": "Michael J."
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          6,
+          9
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2023",
+          9,
+          23
+        ]
+      ]
+    }
+  },
+  {
+    "id": 924,
+    "type": "article",
+    "abstract": "Building upon the fundamental notion of hierarchy, the \"Hierarchical Risk Parity\" (HRP) and the \"Hierarchical Clustering based Asset Allocation\" (HCAA), the Hierarchical Equal Risk Contribution Portfolio (HERC) aims at diversifying capital allocation and risk allocation. HERC merges and enhances the machine learning approach of HCAA and the Top-Down recursive bisection of HRP. In more detail, the modified Top-Down recursive division is based on the shape of dendrogram, follows an Equal Risk Contribution allocation and is extended to downside risk measures such as conditional value at risk (CVaR) and Conditional Drawdown at Risk (CDaR). The out-of-sample performances of hierarchical clustering based portfolios are evaluated across two empirical datasets, which differ in terms of number of assets and composition of the universe (multi-assets and individual stocks). Empirical results highlight that HERC Portfolios based on downside risk measures achieve statistically better risk-adjusted performances, especially those based on the CDaR.",
+    "DOI": "10.2139/ssrn.3237540",
+    "genre": "SSRN Scholarly Paper",
+    "language": "en",
+    "number": "3237540",
+    "publisher": "Social Science Research Network",
+    "publisher-place": "Rochester, NY",
+    "source": "papers.ssrn.com",
+    "title": "The Hierarchical Equal Risk Contribution Portfolio",
+    "URL": "https://papers.ssrn.com/abstract=3237540",
+    "author": [
+      {
+        "family": "Raffinot",
+        "given": "Thomas"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          6,
+          4
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2018",
+          8,
+          23
+        ]
+      ]
+    }
+  },
+  {
+    "id": 725,
+    "type": "article-journal",
+    "archive": "EconLit with Full Text",
+    "archive_location": "2080847",
+    "container-title": "International Journal of Financial Studies",
+    "ISSN": "2227-7072",
+    "issue": "1",
+    "journalAbbreviation": "International Journal of Financial Studies",
+    "page": "1-16",
+    "title": "Using deep reinforcement learning with hierarchical risk parity for portfolio optimization",
+    "volume": "11",
+    "author": [
+      {
+        "family": "Millea",
+        "given": "Adrian"
+      },
+      {
+        "family": "Edalat",
+        "given": "Abbas"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2023",
+          3,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": 969,
+    "type": "article-journal",
+    "abstract": "Variational autoencoders provide a principled framework for learning deep latent-variable models and corresponding inference models. In this work, we provide an introduction to variational autoencoders and some important extensions.",
+    "container-title": "Foundations and Trends® in Machine Learning",
+    "DOI": "10.1561/2200000056",
+    "ISSN": "1935-8237",
+    "issue": "4",
+    "journalAbbreviation": "Found. Trends Mach. Learn.",
+    "page": "307–392",
+    "source": "ACM Digital Library",
+    "title": "An introduction to variational autoencoders",
+    "volume": "12",
+    "author": [
+      {
+        "family": "Kingma",
+        "given": "Diederik P."
+      },
+      {
+        "family": "Welling",
+        "given": "Max"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2019",
+          11,
+          28
+        ]
+      ]
+    }
+  },
+  {
+    "id": 61,
+    "type": "article",
+    "abstract": "How can we perform efficient inference and learning in directed probabilistic models, in the presence of continuous latent variables with intractable posterior distributions, and large datasets? We introduce a stochastic variational inference and learning algorithm that scales to large datasets and, under some mild differentiability conditions, even works in the intractable case. Our contributions are two-fold. First, we show that a reparameterization of the variational lower bound yields a lower bound estimator that can be straightforwardly optimized using standard stochastic gradient methods. Second, we show that for i.i.d. datasets with continuous latent variables per datapoint, posterior inference can be made especially efficient by fitting an approximate inference model (also called a recognition model) to the intractable posterior using the proposed lower bound estimator. Theoretical advantages are reflected in experimental results.",
+    "DOI": "10.48550/arXiv.1312.6114",
+    "note": "arXiv:1312.6114 [stat.ML]",
+    "number": "arXiv:1312.6114",
+    "publisher": "arXiv",
+    "source": "arXiv.org",
+    "title": "Auto-Encoding Variational Bayes",
+    "URL": "http://arxiv.org/abs/1312.6114",
+    "author": [
+      {
+        "family": "Kingma",
+        "given": "Diederik P."
+      },
+      {
+        "family": "Welling",
+        "given": "Max"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          6,
+          5
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2022",
+          12,
+          10
+        ]
+      ]
+    }
+  },
+  {
+    "id": 971,
+    "type": "article-journal",
+    "abstract": "The Annals of Mathematical Statistics",
+    "container-title": "The Annals of Mathematical Statistics",
+    "DOI": "10.1214/aoms/1177729694",
+    "ISSN": "0003-4851, 2168-8990",
+    "issue": "1",
+    "language": "en",
+    "page": "79-86",
+    "publisher": "Institute of Mathematical Statistics",
+    "source": "Project Euclid",
+    "title": "On information and sufficiency",
+    "volume": "22",
+    "author": [
+      {
+        "family": "Kullback",
+        "given": "S."
+      },
+      {
+        "family": "Leibler",
+        "given": "R. A."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "1951",
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": 973,
+    "type": "article-journal",
+    "container-title": "The journal of machine learning research",
+    "ISSN": "1532-4435",
+    "issue": "1",
+    "journalAbbreviation": "The journal of machine learning research",
+    "page": "1929-1958",
+    "publisher": "JMLR. org",
+    "title": "Dropout: A simple way to prevent neural networks from overfitting",
+    "volume": "15",
+    "author": [
+      {
+        "family": "Srivastava",
+        "given": "Nitish"
+      },
+      {
+        "family": "Hinton",
+        "given": "Geoffrey"
+      },
+      {
+        "family": "Krizhevsky",
+        "given": "Alex"
+      },
+      {
+        "family": "Sutskever",
+        "given": "Ilya"
+      },
+      {
+        "family": "Salakhutdinov",
+        "given": "Ruslan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2014"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 979,
+    "type": "article-journal",
+    "container-title": "Advances in neural information processing systems",
+    "journalAbbreviation": "Advances in neural information processing systems",
+    "title": "Simple and scalable predictive uncertainty estimation using deep ensembles",
+    "volume": "30",
+    "author": [
+      {
+        "family": "Lakshminarayanan",
+        "given": "Balaji"
+      },
+      {
+        "family": "Pritzel",
+        "given": "Alexander"
+      },
+      {
+        "family": "Blundell",
+        "given": "Charles"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2017"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 980,
+    "type": "book",
+    "abstract": "Until the advent of powerful and accessible computing methods, the experimenter was often confronted with a difficult choice. Either describe an accurate model of a phenomenon, which would usually preclude the computation of explicit answers, or choose a standard model which would allow this computation, but may not be a close representation of a realistic model. This dilemma is present in many branches of statistical applications, for example, in electrical engineering, aeronautics, biology, networks, and astronomy. To use realistic models, the researchers in these disciplines have often developed original approaches for model fitting that are customized for their own problems. (This is particularly true of physicists, the originators of Markov chain Monte Carlo methods.) Traditional methods of analysis, such as the usual numerical analysis techniques, are not well adapted for such settings.",
+    "DOI": "https://doi.org/10.1007/978-1-4757-4145-2",
+    "ISBN": "978-1-4757-4145-2",
+    "language": "en",
+    "publisher": "Springer",
+    "publisher-place": "New York, NY",
+    "source": "Springer Link",
+    "title": "Monte Carlo statistical methods",
+    "URL": "https://doi.org/10.1007/978-1-4757-4145-2_1",
+    "author": [
+      {
+        "family": "Robert",
+        "given": "Christian P."
+      },
+      {
+        "family": "Casella",
+        "given": "George"
+      }
+    ],
+    "editor": [
+      {
+        "family": "Robert",
+        "given": "Christian P."
+      },
+      {
+        "family": "Casella",
+        "given": "George"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          6,
+          16
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2004"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 909,
+    "type": "article-journal",
+    "abstract": "We examine the implications of arbitrage in a market with many assets. The absence of arbitrage opportunities implies that the linear functionals that give the mean and cost of a portfolio are continuous; hence there exist unique portfolios that represent these functionals. These portfolios span the mean-variance efficient set. We resolve the question of when a market with many assets permits so much diversification that risk-free investment opportunities are available. Ross [12, 14] showed that if there is a factor structure, then the mean returns are approximately linear functions of factor loadings. We define an approximate factor structure and show that this weaker restriction is sufficient for Ross' result. If the covariance matrix of the asset returns has only K unbounded eigenvalues, then there is an approximate factor structure and it is unique. The corresponding K eigenvectors converge and play the role of factor loadings. Hence only a principal component analysis is needed in empirical work.",
+    "container-title": "Econometrica",
+    "DOI": "10.2307/1912275",
+    "ISSN": "0012-9682",
+    "issue": "5",
+    "page": "1281-1304",
+    "publisher": "[Wiley, Econometric Society]",
+    "source": "JSTOR",
+    "title": "Arbitrage, factor structure, and mean-variance analysis on large asset markets",
+    "volume": "51",
+    "author": [
+      {
+        "family": "Chamberlain",
+        "given": "Gary"
+      },
+      {
+        "family": "Rothschild",
+        "given": "Michael"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "1983"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 913,
+    "type": "article-journal",
+    "abstract": "Portfolio optimization is an important part of portfolio management. It realizes the trade-off between maximizing expected return and minimizing risk. A better portfolio optimization model helps investors achieve higher expected returns under the same risk level. This paper proposes a novel prediction based portfolio optimization model. This model uses autoencoder (AE) for feature extraction and long short term memory (LSTM) network to predict stock return, then predicted and historical returns are utilized to build a portfolio optimization model by advancing worst-case omega model. In order to show the effect of AE, the LSTM network without any feature extraction methods is used as a benchmark in stock prediction. Also, an equally weighted portfolio is considered as a comparison to reveal the advantage of the worst-case omega model. Empirical results show that the proposed model significantly outperforms the equally weighted portfolio, and a high risk–return preference is more suitable to this model. In addition, even after deducting transaction fees, this model still achieves a satisfying return and performs better than the state-of-art prediction based portfolio optimization models. Thus, this paper recommends applying this model in practical investment.",
+    "container-title": "Computers & Industrial Engineering",
+    "DOI": "10.1016/j.cie.2023.109023",
+    "ISSN": "0360-8352",
+    "journalAbbreviation": "Computers & Industrial Engineering",
+    "page": "Article 109023",
+    "source": "ScienceDirect",
+    "title": "A novel prediction based portfolio optimization model using deep learning",
+    "volume": "177",
+    "author": [
+      {
+        "family": "Ma",
+        "given": "Yilin"
+      },
+      {
+        "family": "Wang",
+        "given": "Weizhong"
+      },
+      {
+        "family": "Ma",
+        "given": "Qianting"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2023",
+          3,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": 911,
+    "type": "book",
+    "edition": "2nd",
+    "language": "English",
+    "publisher": "OTexts",
+    "source": "research.monash.edu",
+    "title": "Forecasting: Principles and practice",
+    "title-short": "Forecasting",
+    "URL": "https://research.monash.edu/en/publications/forecasting-principles-and-practice-2/",
+    "author": [
+      {
+        "family": "Hyndman",
+        "given": "Robin John"
+      },
+      {
+        "family": "Athanasopoulos",
+        "given": "George"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          6,
+          4
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2018"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 918,
+    "type": "article-journal",
+    "abstract": "This paper considers the impact of Shao's (1993) recent results regarding the asymptotic inconsistency of model selection via leave-one-out cross-validation on h-block cross-validation, a cross-validatory method for dependent data proposed by Burman, Chow and Nolan (1994, Journal of Time Series Analysis 13, 189–207). It is shown that h-block cross-validation is inconsistent in the sense of Shao (1993, Journal of American Statistical Association 88(422), 486–495) and therefore is not asymptotically optimal. A modification of the h-block method, dubbed ‘hv-block’ cross-validation, is proposed which is asymptotically optimal. The proposed approach is consistent for general stationary observations in the sense that the probability of selecting the model with the best predictive ability converges to 1 as the total number of observations approaches infinity. This extends existing results and yields a new approach which contains leave-one-out cross-validation, leave-nv-out cross-validation, and h-block cross-validation as special cases. Applications are considered.",
+    "container-title": "Journal of Econometrics",
+    "DOI": "https://doi.org/10.1016/S0304-4076(00)00030-0",
+    "ISSN": "0304-4076",
+    "issue": "1",
+    "journalAbbreviation": "Journal of Econometrics",
+    "page": "39-61",
+    "source": "ScienceDirect",
+    "title": "Consistent cross-validatory model-selection for dependent data: Hv-block cross-validation",
+    "title-short": "Consistent cross-validatory model-selection for dependent data",
+    "volume": "99",
+    "author": [
+      {
+        "family": "Racine",
+        "given": "Jeff"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2000",
+          11,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": 908,
+    "type": "article-journal",
+    "abstract": "The purpose of this study is to introduce new design-criteria for next-generation hyperparameter optimization software. The criteria we propose include (1) deﬁne-by-run API that allows users to construct the parameter search space dynamically, (2) eﬃcient implementation of both searching and pruning strategies, and (3) easy-to-setup, versatile architecture that can be deployed for various purposes, ranging from scalable distributed computing to light-weight experiment conducted via interactive interface. In order to prove our point, we will introduce Optuna, an optimization software which is a culmination of our eﬀort in the development of a next generation optimization software. As an optimization software designed with deﬁne-by-run principle, Optuna is particularly the ﬁrst of its kind. We will present the design-techniques that became necessary in the development of the software that meets the above criteria, and demonstrate the power of our new design through experimental results and real world applications. Our software is available under the MIT license (https://github.com/pfnet/optuna/).",
+    "container-title": "Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining",
+    "DOI": "10.1145/3292500.3330701",
+    "language": "en",
+    "page": "2623-2631",
+    "publisher": "ACM",
+    "publisher-place": "Anchorage AK USA",
+    "source": "DOI.org (Crossref)",
+    "title": "Optuna: A next-generation hyperparameter optimization framework",
+    "title-short": "Optuna",
+    "author": [
+      {
+        "family": "Akiba",
+        "given": "Takuya"
+      },
+      {
+        "family": "Sano",
+        "given": "Shotaro"
+      },
+      {
+        "family": "Yanase",
+        "given": "Toshihiko"
+      },
+      {
+        "family": "Ohta",
+        "given": "Takeru"
+      },
+      {
+        "family": "Koyama",
+        "given": "Masanori"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2019",
+          7,
+          25
+        ]
+      ]
+    }
+  },
+  {
+    "id": 963,
+    "type": "webpage",
+    "abstract": "The MSCI NUAM Index is designed to represent the performance of the combined equity markets of Chile, Colombia and Peru.",
+    "container-title": "MSCI",
+    "language": "es",
+    "title": "MSCI NUAM Index",
+    "URL": "https://www.msci.com/indexes/index-series/msci-nuam-index",
+    "author": [
+      {
+        "literal": "MSCI"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          6,
+          11
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2026"
+        ]
+      ]
+    }
+  }
+]
